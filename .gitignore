@@ -1,27 +1,30 @@
-# Dependencies
+# dependencies
 /node_modules
 /.pnp
 .pnp.js
 
-# Next.js Build
+# testing
+/coverage
+
+# next.js
 /.next/
 /out/
 
-# Production & Temp Files
-/uploads
-/temp_prints
-print-agent/temp_prints
-mock_db.json
-dev.db
-*.log
+# production
+/build
 
-# Environment variables (Do not commit secrets)
-.env
-.env*.local
-
-# IDE & OS
+# misc
 .DS_Store
 *.pem
-.idea
-.vscode
-.vercel
+
+# env files
+.env*.local
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local database/files
+mock_db.json
+uploads/
