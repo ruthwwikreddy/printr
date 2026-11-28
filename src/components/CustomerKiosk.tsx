@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useCallback } from 'react';
+import Link from 'next/link';
 import {
   Printer,
   UploadCloud,
@@ -417,6 +418,9 @@ export default function CustomerKiosk() {
               </span>
               <span className="live-text">Printer Online</span>
             </div>
+            <Link href="/admin" className="header-admin-link" title="Shop Owner Control Center">
+              <span>Admin</span>
+            </Link>
           </div>
         </div>
       </header>

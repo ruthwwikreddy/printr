@@ -90,6 +90,29 @@ for real-time updates and shop settings. Nothing else is required — no Postgre
 - Windows only: [SumatraPDF](https://www.sumatrapdfreader.org/) is recommended for silent PDF printing.
  
 ## 5. Quick start (local)
+
+### Run with an AI Agent (One-Click Prompt)
+If you are using an AI coding agent (such as Antigravity, Claude Code, Cursor, or Copilot), copy and paste this prompt into your agent:
+
+```text
+You are setting up and running Printr, the open-source autonomous printing OS.
+
+Architecture & Specifications:
+- Next.js 14 Hub: `src/` (Customer Kiosk at `/app`, Shop Control Center at `/admin`, and `/api/*`).
+- Hardware Print Daemon: `print-agent/agent.js` (polls `/api/agent` for paid orders and dispatches to local printer via CUPS or PowerShell).
+- Database: Stores orders locally in `mock_db.json` (optional Cloud Firestore mirror).
+- Default Admin Password: `printr-admin` (or `ADMIN_PASSWORD` from `.env.local`).
+
+Instructions:
+1. Run `npm install` to ensure all dependencies are installed.
+2. Start the web hub in the background with `npm run dev` (running on port 3000).
+3. Confirm health by checking `http://localhost:3000/api/admin/auth`.
+4. Start the hardware print agent in the background:
+   `BACKEND_URL="http://localhost:3000" node print-agent/agent.js`
+5. Verify both the customer kiosk (`http://localhost:3000/app`) and admin dashboard (`http://localhost:3000/admin`) are online and functioning.
+```
+
+### Manual setup
  
 ```bash
 git clone https://github.com/ruthwwikreddy/printr.git

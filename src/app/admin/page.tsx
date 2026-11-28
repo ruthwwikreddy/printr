@@ -381,8 +381,24 @@ export default function AdminDashboard() {
             <div className="pa-login-hint">
               {usingDefaultPassword ? (
                 <>
-                  No <code>ADMIN_PASSWORD</code> is set, so the default <code>printr-admin</code> is
-                  active. Set the variable in your environment before going live.
+                  No <code>ADMIN_PASSWORD</code> is set, so the default{' '}
+                  <button
+                    type="button"
+                    onClick={() => setPassword('printr-admin')}
+                    style={{
+                      cursor: 'pointer',
+                      background: 'none',
+                      border: 'none',
+                      padding: 0,
+                      font: 'inherit',
+                      color: 'inherit',
+                      textDecoration: 'underline',
+                    }}
+                    title="Click to fill password"
+                  >
+                    <code>printr-admin</code>
+                  </button>{' '}
+                  is active. (Click to fill)
                 </>
               ) : (
                 <>

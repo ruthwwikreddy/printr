@@ -61,12 +61,16 @@ export default function LandingPage() {
             <a href="#features">Features</a>
             <a href="#setup">Setup</a>
             <a href="#faq">FAQ</a>
+            <Link href="/admin">Shop Admin</Link>
             <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
           </div>
 
           <div className={styles.navRight}>
+            <Link href="/admin" className={`${styles.btn} ${styles.btnWhite} ${styles.btnPill}`}>
+              Admin
+            </Link>
             <Link href="/app" className={`${styles.btn} ${styles.btnBlack} ${styles.btnPill}`}>
               Kiosk
             </Link>

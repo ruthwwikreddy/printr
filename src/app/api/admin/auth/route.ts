@@ -22,13 +22,17 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'Incorrect password' }, { status: 401 });
   }
 
+  const isHttps =
+    request.url.startsWith('https://') ||
+    request.headers.get('x-forwarded-proto') === 'https';
+
   const response = NextResponse.json({ success: true });
   response.cookies.set({
     name: ADMIN_COOKIE,
     value: sessionToken(getAdminPassword()),
     httpOnly: true,
     sameSite: 'lax',
-    secure: process.env.NODE_ENV === 'production',
+    secure: isHttps,
     path: '/',
     maxAge: 60 * 60 * 24 * 7,
   });
