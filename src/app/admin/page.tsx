@@ -402,13 +402,25 @@ export default function AdminDashboard() {
       <div className="pa-shell">
         {/* ── Sidebar ─────────────────────────────────────── */}
         <aside className="pa-sidebar">
-          <div className="pa-brand">
-            <div className="pa-brand-logo">
-              <Printer size={19} strokeWidth={2.4} />
+          <div className="pa-brand-row">
+            <div className="pa-brand">
+              <div className="pa-brand-logo">
+                <Printer size={19} strokeWidth={2.4} />
+              </div>
+              <div className="pa-brand-text">
+                <span className="pa-brand-name">{shopName}</span>
+                <span className="pa-brand-role">Shop Control Center</span>
+              </div>
             </div>
-            <div className="pa-brand-text">
-              <span className="pa-brand-name">{shopName}</span>
-              <span className="pa-brand-role">Shop Control Center</span>
+
+            <div className="pa-mobile-top-actions">
+              <Link className="pa-btn pa-btn-sm pa-btn-primary" href="/app" target="_blank" title="Open Kiosk">
+                <ArrowUpRight size={13} />
+                <span>Kiosk</span>
+              </Link>
+              <button type="button" className="pa-btn pa-btn-sm" onClick={handleLogout} title="Log out">
+                <LogOut size={13} />
+              </button>
             </div>
           </div>
 
@@ -443,7 +455,7 @@ export default function AdminDashboard() {
             </div>
             <a className="pa-side-link" href={kioskUrl} target="_blank" rel="noreferrer">
               <ExternalLink size={14} />
-              Open customer kiosk
+              <span>Open customer kiosk</span>
             </a>
             <a
               className="pa-side-link"
@@ -452,11 +464,11 @@ export default function AdminDashboard() {
               rel="noreferrer"
             >
               <Github size={14} />
-              Docs &amp; source
+              <span>Docs &amp; source</span>
             </a>
             <button type="button" className="pa-side-link" onClick={handleLogout}>
               <LogOut size={14} />
-              Log out
+              <span>Log out</span>
             </button>
           </div>
         </aside>
@@ -475,11 +487,11 @@ export default function AdminDashboard() {
               </span>
               <button type="button" className="pa-btn" onClick={manualRefresh}>
                 <RefreshCw size={14} className={refreshing ? 'animate-spin' : ''} />
-                Refresh
+                <span>Refresh</span>
               </button>
               <Link className="pa-btn pa-btn-primary" href="/app" target="_blank">
                 <ArrowUpRight size={14} />
-                Kiosk
+                <span>Kiosk</span>
               </Link>
             </div>
           </header>
@@ -893,17 +905,17 @@ export default function AdminDashboard() {
                         Everything except the standee is hidden when printing.
                       </p>
                       <button type="button" className="pa-btn pa-btn-primary" onClick={() => window.print()}>
-                        <Printer size={15} /> Print standee
+                        <Printer size={15} /> <span>Print standee</span>
                       </button>
                       <button
                         type="button"
                         className="pa-btn"
                         onClick={() => copyToClipboard(kioskUrl, 'kiosk')}
                       >
-                        {copiedCmd === 'kiosk' ? <Check size={14} /> : <Copy size={14} />} Copy kiosk link
+                        {copiedCmd === 'kiosk' ? <Check size={14} /> : <Copy size={14} />} <span>Copy kiosk link</span>
                       </button>
                       <a className="pa-btn" href={standeeQrUrl} target="_blank" rel="noreferrer">
-                        <ExternalLink size={14} /> Download QR image
+                        <ExternalLink size={14} /> <span>Download QR image</span>
                       </a>
                     </div>
                   </div>
