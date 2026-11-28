@@ -442,7 +442,7 @@ export default function CustomerKiosk() {
           <div className="step-divider"></div>
           <div className={`step-item ${step === 'status' ? 'active' : ''}`}>
             <span className="step-num">4</span>
-            <span className="step-label">Print Status</span>
+            <span className="step-label">Status</span>
           </div>
         </div>
 

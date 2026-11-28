@@ -266,12 +266,15 @@ export default function LandingPage() {
 
           <div className={styles.grid2}>
             <div className={styles.card}>
-              <h3>Windows 10 / 11 / Server</h3>
+              <div className={styles.cardHeaderRow}>
+                <h3>Windows 10 / 11 / Server</h3>
+                <span className={styles.platformBadge}>PowerShell</span>
+              </div>
               <p>
                 Uses PowerShell / SumatraPDF. Double-click <code>start-windows.bat</code> to run.
               </p>
               <div className={styles.cmdLine}>
-                <span>
+                <span className={styles.cmdText}>
                   set BACKEND_URL=https://print.yourshop.com &amp;&amp; node print-agent\agent.js
                 </span>
                 <button
@@ -290,13 +293,16 @@ export default function LandingPage() {
             </div>
 
             <div className={styles.card}>
-              <h3>macOS, Linux &amp; Raspberry Pi</h3>
+              <div className={styles.cardHeaderRow}>
+                <h3>macOS, Linux &amp; Raspberry Pi</h3>
+                <span className={styles.platformBadge}>CUPS (lp)</span>
+              </div>
               <p>
                 Uses native CUPS (<code>lp</code>) with automatic paper size, colour, and duplex
                 options.
               </p>
               <div className={styles.cmdLine}>
-                <span>
+                <span className={styles.cmdText}>
                   BACKEND_URL=&quot;https://print.yourshop.com&quot; ./print-agent/start-mac-linux.sh
                 </span>
                 <button
@@ -327,7 +333,7 @@ export default function LandingPage() {
             <div className={styles.card}>
               <h3>1. Clone and run locally</h3>
               <div className={styles.cmdLine}>
-                <span>
+                <span className={styles.cmdText}>
                   git clone https://github.com/ruthwwikreddy/printr.git &amp;&amp; cd printr
                   &amp;&amp; npm install &amp;&amp; npm run dev
                 </span>

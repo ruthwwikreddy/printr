@@ -3116,11 +3116,14 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
+  max-width: 100%;
 }
 
 .qr-code-img {
   border-radius: var(--radius-sm);
   display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .qr-badge-amount {
@@ -3179,18 +3182,20 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px;
-  background: #ffffff;
+  padding: 13px;
+  background: #000000;
   border: 1px solid #000000;
   border-radius: var(--radius-sm);
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 750;
-  color: #000000 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   transition: all 0.2s ease;
 }
 
 .btn-upi-intent:hover {
-  background: var(--bg-hover);
+  background: #27272a;
+  transform: translateY(-1px);
 }
 
 .verification-trigger-box {
@@ -3375,6 +3380,401 @@ button {
 .toast-error {
   background: #ef4444;
   color: #ffffff;
+}
+
+/* ── Kiosk Mobile Responsiveness ── */
+@media (max-width: 640px) {
+  .header-inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .header-brand {
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .brand-logo-badge {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-logo-badge svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .brand-titles {
+    min-width: 0;
+  }
+
+  .brand-title-wrap {
+    gap: 6px;
+  }
+
+  .brand-main-title {
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 175px;
+  }
+
+  .brand-station-pill {
+    font-size: 9.5px;
+    padding: 1px 6px;
+  }
+
+  .brand-sub-wrap {
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .brand-sub-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 160px;
+  }
+
+  .brand-address-text,
+  .sub-dot {
+    display: none;
+  }
+
+  .status-pill-live {
+    padding: 4px 9px;
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .terminal-main {
+    padding: 14px 12px 64px;
+  }
+
+  .terminal-stepper {
+    padding: 8px 10px;
+    margin-bottom: 14px;
+    border-radius: var(--radius-sm);
+    gap: 4px;
+  }
+
+  .step-item {
+    gap: 5px;
+  }
+
+  .step-num {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+  }
+
+  .step-label {
+    font-size: 11px;
+  }
+
+  .step-divider {
+    margin: 0 4px;
+  }
+
+  .terminal-card {
+    padding: 18px 14px;
+    border-radius: var(--radius-lg);
+  }
+
+  .card-header-clean {
+    margin-bottom: 16px;
+  }
+
+  .card-title {
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+
+  .card-desc {
+    font-size: 12.5px;
+  }
+
+  /* Step 1: Upload Dropzone & Rates */
+  .dropzone-box {
+    padding: 26px 14px;
+    border-radius: var(--radius-md);
+  }
+
+  .dropzone-icon-circle {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+  }
+
+  .dropzone-icon-circle svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .dropzone-prompt {
+    font-size: 15px;
+  }
+
+  .dropzone-specs {
+    font-size: 11.5px;
+    margin-bottom: 14px;
+  }
+
+  .btn-browse-file {
+    width: 100%;
+    max-width: 220px;
+    padding: 12px 20px;
+    font-size: 13.5px;
+  }
+
+  .rates-preview-strip {
+    margin-top: 18px;
+    padding-top: 14px;
+  }
+
+  .rates-grid-compact {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .rate-badge {
+    padding: 8px 10px;
+  }
+
+  .rate-name {
+    font-size: 11.5px;
+  }
+
+  .rate-val {
+    font-size: 14px;
+  }
+
+  .shop-location-info {
+    margin-top: 14px;
+    gap: 10px;
+    font-size: 11.5px;
+  }
+
+  /* Step 2: Configure */
+  .file-info-summary {
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    gap: 10px;
+  }
+
+  .file-icon-box {
+    width: 36px;
+    height: 36px;
+  }
+
+  .file-name-truncate {
+    font-size: 13px;
+  }
+
+  .file-sub-meta {
+    font-size: 11px;
+  }
+
+  .file-pages-pill {
+    font-size: 10.5px;
+    padding: 3px 8px;
+    white-space: nowrap;
+  }
+
+  .options-layout {
+    gap: 14px;
+  }
+
+  .option-field-group {
+    gap: 6px;
+  }
+
+  .field-label {
+    font-size: 12.5px;
+  }
+
+  .toggle-button-group {
+    gap: 8px;
+  }
+
+  .toggle-option-btn {
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+  }
+
+  .opt-title {
+    font-size: 13px;
+  }
+
+  .opt-desc {
+    font-size: 11px;
+  }
+
+  .options-sub-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stepper-counter {
+    height: 46px;
+  }
+
+  .stepper-btn {
+    width: 48px;
+    height: 100%;
+  }
+
+  .stepper-value {
+    font-size: 16px;
+  }
+
+  .input-clean {
+    height: 46px;
+    font-size: 16px; /* prevent iOS auto-zoom */
+    padding: 0 12px;
+  }
+
+  .checkout-summary-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+
+  .breakdown-col {
+    text-align: center;
+    align-items: center;
+  }
+
+  .breakdown-calc {
+    font-size: 11.5px;
+  }
+
+  .breakdown-total {
+    font-size: 14px;
+  }
+
+  .breakdown-total strong {
+    font-size: 20px;
+  }
+
+  .btn-checkout-primary {
+    width: 100%;
+    min-height: 48px;
+    font-size: 14.5px;
+    justify-content: center;
+    padding: 12px;
+    border-radius: var(--radius-sm);
+  }
+
+  /* Step 3: Payment */
+  .payment-qr-container {
+    gap: 16px;
+  }
+
+  .qr-box-frame {
+    padding: 12px;
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .qr-code-img {
+    width: 100%;
+    height: auto;
+    max-width: 210px;
+    aspect-ratio: 1;
+  }
+
+  .qr-badge-amount {
+    font-size: 15px;
+    padding: 4px 16px;
+    margin-top: 8px;
+  }
+
+  .payment-meta-details {
+    padding: 12px 14px;
+    gap: 7px;
+  }
+
+  .meta-line {
+    font-size: 12px;
+  }
+
+  .btn-upi-intent {
+    padding: 14px;
+    font-size: 14px;
+    min-height: 48px;
+    background: #000000;
+    color: #ffffff !important;
+    border-color: #000000;
+  }
+
+  .btn-upi-intent:hover {
+    background: #27272a;
+  }
+
+  .btn-verify-payment {
+    padding: 14px;
+    font-size: 14px;
+    min-height: 48px;
+  }
+
+  /* Step 4: Live Status */
+  .status-timeline-box {
+    gap: 12px;
+    margin: 18px 0;
+  }
+
+  .timeline-node {
+    padding: 12px 12px;
+    gap: 10px;
+  }
+
+  .node-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .node-title {
+    font-size: 13px;
+  }
+
+  .node-desc {
+    font-size: 11.5px;
+  }
+
+  .btn-print-another {
+    width: 100%;
+    justify-content: center;
+    padding: 14px;
+    font-size: 13.5px;
+    min-height: 48px;
+  }
+
+  .terminal-toast {
+    width: calc(100% - 28px);
+    max-width: 400px;
+    justify-content: center;
+    font-size: 12px;
+    padding: 10px 14px;
+    top: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-main-title {
+    max-width: 130px;
+  }
+
+  .brand-sub-title {
+    max-width: 120px;
+  }
+
+  .step-label {
+    font-size: 9.5px;
+  }
 }
 
 /* ==========================================================================
