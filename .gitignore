@@ -5,7 +5,7 @@
 
 # testing
 /coverage
-
+/video
 # next.js
 /.next/
 /out/
@@ -28,3 +28,5 @@ yarn-error.log*
 # local database/files
 mock_db.json
 uploads/
+
+node_modules/

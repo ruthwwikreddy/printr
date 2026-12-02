@@ -10,7 +10,13 @@ comes out of your printer — with nobody standing behind the counter.
 [Live site](https://printr.ruthwikreddy.live) · [Customer kiosk](https://printr.ruthwikreddy.live/app) · [Source](https://github.com/ruthwwikreddy/printr) · Built by [Ruthwik Reddy](https://www.ruthwikreddy.live/)
  
 MIT licensed · No platform fee · Self-hostable on a free Vercel plan
- 
+
+<br />
+
+<video src="docs/printr-demo.mp4" controls playsinline width="100%"></video>
+
+[Watch the full 1080p demo video (`docs/printr-demo.mp4`)](docs/printr-demo.mp4)
+
 </div>
  
 ---
